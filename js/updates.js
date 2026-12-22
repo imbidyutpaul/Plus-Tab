@@ -7,13 +7,12 @@
 import * as store from './store.js';
 import { note } from './quiet-errors.js';
 
-export const REPO = 'rahul-codes-insta/better-tab';
+export const REPO = 'imbidyutpaul/Plus-Tab';
 const API = `https://api.github.com/repos/${REPO}/releases/latest`;
 const PAGES = `https://github.com/${REPO}/releases`;
-// The zip this repository publishes. v1 installs whichever asset is named like a zip and
-// listed first; that release file is BetterTab.zip. Ask for it by name so a second zip
+// The zip this repository publishes (PlusTab.zip). Ask for it by name so a second zip
 // uploaded ahead of it is not what gets installed.
-export const RELEASE_ZIP = 'BetterTab.zip';
+export const RELEASE_ZIP = 'PlusTab.zip';
 const zipFileName = (u) => {
   try { return new URL(u).pathname.split('/').pop().toLowerCase(); } catch { return ''; }
 };
@@ -34,7 +33,7 @@ function clean(rel) {
   if (!rel || typeof rel !== 'object' || !VERSION.test(String(rel.version || ''))) return null;
   return {
     version: String(rel.version),
-    title: String(rel.title || `BetterTab ${rel.version}`).slice(0, 80),
+    title: String(rel.title || `Plus Tab ${rel.version}`).slice(0, 80),
     notes: isReleasePage(rel.notes) ? rel.notes : PAGES,
     download: isReleaseZip(rel.download) ? rel.download : (isReleasePage(rel.download) ? rel.download : PAGES),
   };

@@ -17,6 +17,16 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/imbidyutpaul/Plus-Tab/releases/latest/download/PlusTab.zip">
+    <img src="https://img.shields.io/badge/Download-PlusTab.zip%20(v2.0.0)-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Download PlusTab.zip latest release">
+  </a>
+  &nbsp;
+  <a href="https://github.com/imbidyutpaul/Plus-Tab/releases/latest">
+    <img src="https://img.shields.io/badge/Release-Notes-1f2937?style=for-the-badge&logo=github&logoColor=white" alt="View latest release notes">
+  </a>
+</p>
+
+<p align="center">
   <img src="assets/screenshot.jpg" width="920" alt="Plus Tab preview showing the 10:35 Liquid Glass clock behind the Dolomites mountain peak, floating date pill, mode switcher, control capsule, search bar, and dock">
 </p>
 
@@ -78,23 +88,23 @@ Most new tab extensions force a choice: look calm with barely any features, or p
 
 Plus Tab runs locally as an unpacked Chrome / Chromium (Edge, Brave, Arc, Vivaldi) Manifest V3 extension.
 
-### Option 1: Clone with Git (Recommended)
+### Option 1: Direct Download (Fastest — Recommended)
+1. Download **[PlusTab.zip (Latest Release)](https://github.com/imbidyutpaul/Plus-Tab/releases/latest/download/PlusTab.zip)**.
+2. Unzip it into a permanent folder (do not delete or move it after loading).
+
+### Option 2: Clone with Git
 ```bash
 git clone https://github.com/imbidyutpaul/Plus-Tab.git
 ```
-
-### Option 2: Download ZIP
-1. Click the green **Code** button at the top of this repository → **Download ZIP**.
-2. Extract the ZIP to a permanent folder (do not delete or move it after loading).
 
 ### Load Into Chrome
 1. Open **`chrome://extensions`** in your browser.
 2. Turn on **Developer mode** (top-right toggle).
 3. Click **Load unpacked**.
-4. Select the **`Plus-Tab`** folder (the folder containing `manifest.json`).
+4. Select the extracted **`PlusTab`** / **`Plus-Tab`** folder (the folder containing `manifest.json`).
 5. Open a new tab — **Plus Tab** is live.
 
-> **Tip:** To update later, run `git pull` inside the folder (or unzip the latest version over it), then click the **↻** reload icon on the Plus Tab card in `chrome://extensions`.
+> **Tip:** Plus Tab checks GitHub Releases once a day and shows a subtle update card when a newer version is available. You can also run `git pull` (or unzip the latest `PlusTab.zip` over your old folder) and click **↻** on `chrome://extensions`.
 
 ---
 
