@@ -20,6 +20,18 @@
   <img src="assets/screenshot.jpg" width="920" alt="Plus Tab preview showing the 10:35 Liquid Glass clock behind the Dolomites mountain peak, floating date pill, mode switcher, control capsule, search bar, and dock">
 </p>
 
+## Preview Gallery
+
+| **Work Mode — Mountains & App Folders** | **Chill Mode — Emerald Hills & Live Widgets** |
+| :---: | :---: |
+| <img src="assets/preview-work.jpg" width="460" alt="Work mode with dusk mountain depth clock, app folders, Google search bar, and AI/Dev dock"> | <img src="assets/preview-hills.jpg" width="460" alt="Chill mode on Emerald Hills with live weather widget, calendar widget, bottom-faded glass clock, and dock"> |
+| *Depth-effect clock, App Folders, expanded search bar & full AI/Dev dock.* | *Dynamic wallpaper-matched look, Weather & Calendar widgets, floating glass dock.* |
+
+<p align="center">
+  <img src="assets/screenshot.jpg" width="760" alt="Chill mode on Dolomites with crisp sunlit peak depth cutout and bottom-faded Liquid Glass clock"><br>
+  <em>Chill mode — Dolomites depth cutout with subtle bottom-faded Liquid Glass clock &amp; ambient shooting star.</em>
+</p>
+
 ---
 
 ## Why Plus Tab
