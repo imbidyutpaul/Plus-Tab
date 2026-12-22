@@ -1,0 +1,27 @@
+# OS & system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+desktop.ini
+
+# Extension packages & signing keys (never commit private keys)
+*.zip
+*.crx
+*.pem
+
+# Secrets & local environment
+.env
+.env.*
+*.key
+*.secret
+
+# Dependencies & tooling caches
+node_modules/
+.cache/
+.vscode/
+.idea/
+.claude/
+scratch/
+*.log
+*.tmp
+*.bak
